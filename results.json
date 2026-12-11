@@ -1,0 +1,221 @@
+{
+  "kpi": {
+    "total_orders": 6000,
+    "delivered_orders": 5152,
+    "total_revenue": 18406070.9,
+    "avg_order_value": 3572.606929347826,
+    "unique_customers": 1340,
+    "avg_rating": 3.829386645962733,
+    "cancel_rate_pct": 8.583333333333334,
+    "return_rate_pct": 5.55,
+    "revenue_2024": 8698613.450000001,
+    "revenue_2025": 9707457.45,
+    "yoy_growth_pct": 11.597756421743256
+  },
+  "cleaning": {
+    "raw_rows": 6045,
+    "duplicates_removed": 45,
+    "clean_rows": 6000,
+    "missing_filled": {
+      "Age": 120,
+      "Payment_Mode": 90,
+      "City": 60
+    }
+  },
+  "monthly_peak_2025": {
+    "month": "Oct",
+    "revenue": 1126696.95
+  },
+  "oct_nov_share_pct": 21.403784769730514,
+  "category": {
+    "Electronics": {
+      "Revenue": 8078896.6,
+      "Share_pct": 43.89,
+      "Orders": 1169,
+      "Avg_Rating": 3.83
+    },
+    "Fashion": {
+      "Revenue": 4357234.65,
+      "Share_pct": 23.67,
+      "Orders": 1343,
+      "Avg_Rating": 3.8
+    },
+    "Home & Kitchen": {
+      "Revenue": 3010536.35,
+      "Share_pct": 16.36,
+      "Orders": 936,
+      "Avg_Rating": 3.85
+    },
+    "Sports": {
+      "Revenue": 1979696.45,
+      "Share_pct": 10.76,
+      "Orders": 533,
+      "Avg_Rating": 3.84
+    },
+    "Beauty": {
+      "Revenue": 584056.35,
+      "Share_pct": 3.17,
+      "Orders": 650,
+      "Avg_Rating": 3.83
+    },
+    "Books": {
+      "Revenue": 395650.5,
+      "Share_pct": 2.15,
+      "Orders": 521,
+      "Avg_Rating": 3.85
+    }
+  },
+  "top_products": [
+    [
+      "Smartphone",
+      3952668.0
+    ],
+    [
+      "Saree",
+      1599607.0
+    ],
+    [
+      "Smartwatch",
+      1519737.0
+    ],
+    [
+      "Sneakers",
+      1382383.0
+    ],
+    [
+      "Earbuds",
+      1341544.0
+    ],
+    [
+      "Mixer Grinder",
+      1168462.0
+    ],
+    [
+      "Cycle",
+      839142.0
+    ],
+    [
+      "Dinner Set",
+      747612.0
+    ],
+    [
+      "Bluetooth Speaker",
+      688889.0
+    ],
+    [
+      "Jeans",
+      650412.0
+    ]
+  ],
+  "region": {
+    "West": {
+      "Revenue": 5418089.0,
+      "Orders": 1485,
+      "AOV": 3649.0
+    },
+    "South": {
+      "Revenue": 5311470.0,
+      "Orders": 1392,
+      "AOV": 3816.0
+    },
+    "North": {
+      "Revenue": 4910028.0,
+      "Orders": 1421,
+      "AOV": 3455.0
+    },
+    "East": {
+      "Revenue": 2766485.0,
+      "Orders": 854,
+      "AOV": 3239.0
+    }
+  },
+  "top_cities": {
+    "Mumbai": 1689541.0,
+    "Jaipur": 1509351.0,
+    "Kochi": 1410165.0,
+    "Lucknow": 1363910.0,
+    "Chennai": 1352156.0
+  },
+  "payment_share_pct": {
+    "UPI": 45.7,
+    "Cash on Delivery": 19.2,
+    "Credit Card": 16.4,
+    "Debit Card": 12.4,
+    "Net Banking": 6.4
+  },
+  "status_by_payment_pct": {
+    "Cash on Delivery": {
+      "Cancelled": 10.3,
+      "Delivered": 84.0,
+      "Returned": 5.7
+    },
+    "Credit Card": {
+      "Cancelled": 9.1,
+      "Delivered": 84.8,
+      "Returned": 6.1
+    },
+    "Debit Card": {
+      "Cancelled": 5.8,
+      "Delivered": 89.0,
+      "Returned": 5.2
+    },
+    "Net Banking": {
+      "Cancelled": 6.3,
+      "Delivered": 89.8,
+      "Returned": 3.9
+    },
+    "UPI": {
+      "Cancelled": 8.8,
+      "Delivered": 85.7,
+      "Returned": 5.6
+    }
+  },
+  "age_group_revenue": {
+    "18\u201324": 4998513.0,
+    "25\u201334": 8649553.85,
+    "35\u201344": 4193811.25,
+    "45+": 564192.8
+  },
+  "gender_share_pct": {
+    "Female": 43.3,
+    "Male": 56.7
+  },
+  "discount_rating_corr": 0.0013482428573670267,
+  "rfm_segments": {
+    "Champions": {
+      "Customers": 363,
+      "Revenue": 12706740.8,
+      "Avg_Spend": 35004.8,
+      "Customer_pct": 28.0,
+      "Revenue_pct": 69.0
+    },
+    "Loyal": {
+      "Customers": 283,
+      "Revenue": 3283920.8,
+      "Avg_Spend": 11604.0,
+      "Customer_pct": 21.8,
+      "Revenue_pct": 17.8
+    },
+    "Promising": {
+      "Customers": 146,
+      "Revenue": 345230.2,
+      "Avg_Spend": 2364.6,
+      "Customer_pct": 11.3,
+      "Revenue_pct": 1.9
+    },
+    "Needs Attention": {
+      "Customers": 274,
+      "Revenue": 1683442.2,
+      "Avg_Spend": 6143.9,
+      "Customer_pct": 21.1,
+      "Revenue_pct": 9.1
+    },
+    "At Risk": {
+      "Customers": 230,
+      "Revenue": 386737.0,
+      "Avg_Spend": 1681.5,
+      "Customer_pct": 17.7,
+      "Revenue_pct": 2.1
+    }
+  }
+}
